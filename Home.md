@@ -1,0 +1,5 @@
+The core functionality of Network Functions is stored in the images referred in their corresponding descriptors. The SONATA platform is currently heavily focused on the OpenStack Virtual Infrastructure Management system which on its turn relies on QEMU machine emulation. As a result, the images of VNFs to be deployed via the SP need to be provided in a compatible format such as qcow2 or raw. 
+
+Until this SDK release, the main deployment technology used in the 5GTANGO VIM emulator are Docker containers. The disk images corresponding to these are Docker images. As a result, VNFs which are tested in the emulator based on Docker images cannot directly be reused in the VIM supported by the SP.
+
+In order to make the development and deploying of VNFs easier and less error-prone 5GTANGO introduces VNF image management tool tng-sdk-img. Currently, the main focus of this tool is conversion Docker containers to QEMU-based images. This enables developers to quickly deploy Docker-based VNFs not only on the SDK emulator, but also on the SP.
